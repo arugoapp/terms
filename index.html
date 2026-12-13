@@ -14,27 +14,108 @@
     <meta property="og:title" content="Terms of Service - AruGo">
     <meta property="og:description" content="Read the Terms of Service for the AruGo TV remote app.">
     <meta property="og:type" content="webpage">
-    <meta property="og:url" content="https://arugo.github.io/terms.html">
+    <meta property="og:url" content="https://arugoapp.github.io/terms/">
 
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Terms of Service - AruGo">
     <meta name="twitter:description" content="Read the Terms of Service for the AruGo TV remote app.">
 
     <!-- Canonical URL -->
-    <link rel="canonical" href="https://arugo.github.io/terms.html">
+    <link rel="canonical" href="https://arugoapp.github.io/terms/">
 
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
         "@type": "WebPage",
-        "url": "https://arugo.github.io/terms.html",
+        "url": "https://arugoapp.github.io/terms/",
         "name": "Terms of Service - AruGo",
         "description": "Terms of Service for AruGo, an independent remote control app for compatible Google TV and Android TV devices."
     }
     </script>
 
     <title>Terms of Service - AruGo</title>
-    <link rel="stylesheet" href="styles.css">
+    <!-- Self-contained stylesheet: no external CSS file is required. -->
+    <style>
+        :root {
+            color-scheme: light;
+            --primary: #2563eb;
+            --primary-dark: #1d4ed8;
+            --text: #172033;
+            --muted: #64748b;
+            --surface: #ffffff;
+            --surface-soft: #f8fafc;
+            --border: #e2e8f0;
+            --max-width: 1120px;
+        }
+        *, *::before, *::after { box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            margin: 0;
+            background: #fff;
+            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            font-size: 16px;
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+        a { color: var(--primary); text-decoration: none; }
+        a:hover { color: var(--primary-dark); text-decoration: underline; }
+        .container { width: min(var(--max-width), calc(100% - 40px)); margin: 0 auto; }
+        .announcement-bar {
+            display: flex; justify-content: center; align-items: center; flex-wrap: wrap;
+            gap: 10px; padding: 10px 20px; background: #eff6ff; color: #1e3a8a;
+            font-size: .9rem; text-align: center; border-bottom: 1px solid #dbeafe;
+        }
+        .pill { display: inline-flex; align-items: center; gap: 7px; font-weight: 700; }
+        .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #22c55e; }
+        #site-header { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--border); backdrop-filter: blur(12px); }
+        .nav { min-height: 76px; display: flex; align-items: center; gap: 24px; }
+        .logo { display: flex; align-items: center; gap: 11px; min-width: 0; margin-right: auto; }
+        .logo img { width: 42px; height: 42px; object-fit: contain; border-radius: 12px; }
+        .logo h1 { margin: 0; font-size: 1.25rem; line-height: 1.2; letter-spacing: -.03em; }
+        .logo h1 a { color: var(--text); }
+        .nav-links { display: flex; align-items: center; gap: 26px; padding: 0; margin: 0; list-style: none; }
+        .nav-links a { color: #334155; font-weight: 600; font-size: .94rem; }
+        .nav-toggle { display: none; width: 42px; height: 40px; border: 1px solid var(--border); border-radius: 10px; background: white; cursor: pointer; padding: 9px; }
+        .nav-toggle span { display: block; height: 2px; margin: 4px 0; background: #334155; border-radius: 2px; }
+        .legal-section { padding: 36px 0 76px; }
+        .breadcrumbs { display: flex; align-items: center; gap: 10px; margin-bottom: 24px; color: var(--muted); font-size: .9rem; }
+        .breadcrumbs a { color: var(--muted); }
+        .breadcrumbs .current { color: #334155; }
+        .legal-section > .container > h1 { margin: 0 0 5px; font-size: clamp(2rem, 4vw, 2.8rem); line-height: 1.2; letter-spacing: -.045em; }
+        .section-subtitle { margin: 0 0 30px; color: var(--muted); font-size: .93rem; }
+        .legal-content { max-width: 850px; }
+        .legal-content h2 { margin: 32px 0 8px; font-size: 1.25rem; line-height: 1.35; letter-spacing: -.015em; }
+        .legal-content h2:first-child { margin-top: 0; }
+        .legal-content p { margin: 0 0 14px; color: #334155; }
+        .legal-content ul { margin: 8px 0 18px; padding-left: 1.5rem; color: #334155; }
+        .legal-content li { padding-left: 4px; margin: 5px 0; }
+        footer { padding: 54px 0 24px; background: #f8fafc; border-top: 1px solid var(--border); }
+        .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 36px; }
+        .footer-brand { display: flex; align-items: center; gap: 10px; margin-bottom: 18px; font-weight: 750; font-size: 1.05rem; }
+        .footer-brand img { width: 38px; height: 38px; object-fit: contain; border-radius: 10px; }
+        .footer-col h3 { margin: 0 0 13px; font-size: 1rem; }
+        .footer-col p { margin: 0 0 16px; color: var(--muted); font-size: .92rem; }
+        .footer-col ul { list-style: none; margin: 0; padding: 0; }
+        .footer-col li { margin: 7px 0; font-size: .92rem; }
+        .footer-col li a { color: #475569; }
+        .footer-bottom { width: min(var(--max-width), calc(100% - 40px)); margin: 36px auto 0; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: .82rem; text-align: center; }
+        .footer-bottom p { margin: 7px 0; }
+        @media (max-width: 760px) {
+            .container { width: min(100% - 32px, var(--max-width)); }
+            .nav { min-height: 66px; flex-wrap: wrap; gap: 12px; }
+            .nav-toggle { display: block; }
+            .nav-links { display: none; flex-basis: 100%; align-items: stretch; flex-direction: column; gap: 0; padding: 0 0 12px; }
+            .nav-links.active { display: flex; }
+            .nav-links li a { display: block; padding: 10px 4px; }
+            .legal-section { padding: 26px 0 52px; }
+            .breadcrumbs { margin-bottom: 18px; }
+            .legal-content h2 { font-size: 1.15rem; margin-top: 27px; }
+            .footer-grid { grid-template-columns: 1fr 1fr; gap: 28px 22px; }
+            .footer-grid .footer-col:first-child { grid-column: 1 / -1; }
+        }
+        @media (max-width: 420px) { .footer-grid { grid-template-columns: 1fr; } .footer-grid .footer-col:first-child { grid-column: auto; } }
+    </style>
     <link rel="icon" type="image/png" href="icon.png">
 </head>
 
@@ -51,10 +132,10 @@
         <div class="container">
             <nav class="nav">
                 <div class="logo">
-                    <a href="index.html">
+                    <a href="../">
                         <img src="icon.png" alt="AruGo app icon" class="logo-icon" loading="lazy">
                     </a>
-                    <h1><a href="index.html">AruGo</a></h1>
+                    <h1><a href="../">AruGo</a></h1>
                 </div>
                 <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
                     <span></span>
@@ -62,9 +143,9 @@
                     <span></span>
                 </button>
                 <ul class="nav-links" id="navLinks">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="faq.html">FAQ</a></li>
-                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="../">Home</a></li>
+                    <li><a href="../faq.html">FAQ</a></li>
+                    <li><a href="../contact.html">Contact</a></li>
                 </ul>
             </nav>
         </div>
@@ -74,7 +155,7 @@
     <section class="legal-section">
         <div class="container">
             <nav class="breadcrumbs" aria-label="Breadcrumb">
-                <a href="index.html">Home</a>
+                <a href="../">Home</a>
                 <span class="separator">›</span>
                 <span class="current">Terms of Service</span>
             </nav>
@@ -241,16 +322,16 @@
             <div class="footer-col">
                 <h3>Product</h3>
                 <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="faq.html">FAQ</a></li>
-                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="../">Home</a></li>
+                    <li><a href="../faq.html">FAQ</a></li>
+                    <li><a href="../contact.html">Contact</a></li>
                 </ul>
             </div>
 
             <div class="footer-col">
                 <h3>Legal</h3>
                 <ul>
-                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="../privacy.html">Privacy Policy</a></li>
                     <li><a href="terms.html">Terms of Service</a></li>
                     <li><a href="mailto:arugo.app@gmail.com">Contact</a></li>
                 </ul>
