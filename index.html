@@ -1,378 +1,143 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Terms of Service for AruGo, an independent remote control app for compatible Google TV and Android TV devices.">
-    <meta name="keywords" content="AruGo, terms of service, terms of use, Google TV remote">
-    <meta name="author" content="Smart Remote Labs">
-    <meta name="robots" content="index, follow">
-    <meta name="theme-color" content="#2563EB">
-
-    <!-- Open Graph -->
-    <meta property="og:title" content="Terms of Service - AruGo">
-    <meta property="og:description" content="Read the Terms of Service for the AruGo TV remote app.">
-    <meta property="og:type" content="webpage">
-    <meta property="og:url" content="https://arugoapp.github.io/terms/">
-
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Terms of Service - AruGo">
-    <meta name="twitter:description" content="Read the Terms of Service for the AruGo TV remote app.">
-
-    <!-- Canonical URL -->
-    <link rel="canonical" href="https://arugoapp.github.io/terms/">
-
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "WebPage",
-        "url": "https://arugoapp.github.io/terms/",
-        "name": "Terms of Service - AruGo",
-        "description": "Terms of Service for AruGo, an independent remote control app for compatible Google TV and Android TV devices."
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Terms of Service for AruGo, an independent remote control app for compatible Google TV and Android TV devices.">
+  <meta name="author" content="Smart Remote Labs">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#2563EB">
+  <meta property="og:title" content="Terms of Service - AruGo">
+  <meta property="og:description" content="Read the Terms of Service for the AruGo TV remote app.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://arugoapp.github.io/terms/">
+  <link rel="canonical" href="https://arugoapp.github.io/terms/">
+  <title>Terms of Service - AruGo</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --text: #172033;
+      --muted: #64748b;
+      --link: #2563eb;
+      --border: #e2e8f0;
+      --page: #f8fafc;
     }
-    </script>
-
-    <title>Terms of Service - AruGo</title>
-    <!-- Self-contained stylesheet: no external CSS file is required. -->
-    <style>
-        :root {
-            color-scheme: light;
-            --primary: #2563eb;
-            --primary-dark: #1d4ed8;
-            --text: #172033;
-            --muted: #64748b;
-            --surface: #ffffff;
-            --surface-soft: #f8fafc;
-            --border: #e2e8f0;
-            --max-width: 1120px;
-        }
-        *, *::before, *::after { box-sizing: border-box; }
-        html { scroll-behavior: smooth; }
-        body {
-            margin: 0;
-            background: #fff;
-            color: var(--text);
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            font-size: 16px;
-            line-height: 1.7;
-            -webkit-font-smoothing: antialiased;
-        }
-        a { color: var(--primary); text-decoration: none; }
-        a:hover { color: var(--primary-dark); text-decoration: underline; }
-        .container { width: min(var(--max-width), calc(100% - 40px)); margin: 0 auto; }
-        .announcement-bar {
-            display: flex; justify-content: center; align-items: center; flex-wrap: wrap;
-            gap: 10px; padding: 10px 20px; background: #eff6ff; color: #1e3a8a;
-            font-size: .9rem; text-align: center; border-bottom: 1px solid #dbeafe;
-        }
-        .pill { display: inline-flex; align-items: center; gap: 7px; font-weight: 700; }
-        .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #22c55e; }
-        #site-header { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--border); backdrop-filter: blur(12px); }
-        .nav { min-height: 76px; display: flex; align-items: center; gap: 24px; }
-        .logo { display: flex; align-items: center; gap: 11px; min-width: 0; margin-right: auto; }
-        .logo img { width: 42px; height: 42px; object-fit: contain; border-radius: 12px; }
-        .logo h1 { margin: 0; font-size: 1.25rem; line-height: 1.2; letter-spacing: -.03em; }
-        .logo h1 a { color: var(--text); }
-        .nav-links { display: flex; align-items: center; gap: 26px; padding: 0; margin: 0; list-style: none; }
-        .nav-links a { color: #334155; font-weight: 600; font-size: .94rem; }
-        .nav-toggle { display: none; width: 42px; height: 40px; border: 1px solid var(--border); border-radius: 10px; background: white; cursor: pointer; padding: 9px; }
-        .nav-toggle span { display: block; height: 2px; margin: 4px 0; background: #334155; border-radius: 2px; }
-        .legal-section { padding: 36px 0 76px; }
-        .breadcrumbs { display: flex; align-items: center; gap: 10px; margin-bottom: 24px; color: var(--muted); font-size: .9rem; }
-        .breadcrumbs a { color: var(--muted); }
-        .breadcrumbs .current { color: #334155; }
-        .legal-section > .container > h1 { margin: 0 0 5px; font-size: clamp(2rem, 4vw, 2.8rem); line-height: 1.2; letter-spacing: -.045em; }
-        .section-subtitle { margin: 0 0 30px; color: var(--muted); font-size: .93rem; }
-        .legal-content { max-width: 850px; }
-        .legal-content h2 { margin: 32px 0 8px; font-size: 1.25rem; line-height: 1.35; letter-spacing: -.015em; }
-        .legal-content h2:first-child { margin-top: 0; }
-        .legal-content p { margin: 0 0 14px; color: #334155; }
-        .legal-content ul { margin: 8px 0 18px; padding-left: 1.5rem; color: #334155; }
-        .legal-content li { padding-left: 4px; margin: 5px 0; }
-        footer { padding: 54px 0 24px; background: #f8fafc; border-top: 1px solid var(--border); }
-        .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 36px; }
-        .footer-brand { display: flex; align-items: center; gap: 10px; margin-bottom: 18px; font-weight: 750; font-size: 1.05rem; }
-        .footer-brand img { width: 38px; height: 38px; object-fit: contain; border-radius: 10px; }
-        .footer-col h3 { margin: 0 0 13px; font-size: 1rem; }
-        .footer-col p { margin: 0 0 16px; color: var(--muted); font-size: .92rem; }
-        .footer-col ul { list-style: none; margin: 0; padding: 0; }
-        .footer-col li { margin: 7px 0; font-size: .92rem; }
-        .footer-col li a { color: #475569; }
-        .footer-bottom { width: min(var(--max-width), calc(100% - 40px)); margin: 36px auto 0; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: .82rem; text-align: center; }
-        .footer-bottom p { margin: 7px 0; }
-        @media (max-width: 760px) {
-            .container { width: min(100% - 32px, var(--max-width)); }
-            .nav { min-height: 66px; flex-wrap: wrap; gap: 12px; }
-            .nav-toggle { display: block; }
-            .nav-links { display: none; flex-basis: 100%; align-items: stretch; flex-direction: column; gap: 0; padding: 0 0 12px; }
-            .nav-links.active { display: flex; }
-            .nav-links li a { display: block; padding: 10px 4px; }
-            .legal-section { padding: 26px 0 52px; }
-            .breadcrumbs { margin-bottom: 18px; }
-            .legal-content h2 { font-size: 1.15rem; margin-top: 27px; }
-            .footer-grid { grid-template-columns: 1fr 1fr; gap: 28px 22px; }
-            .footer-grid .footer-col:first-child { grid-column: 1 / -1; }
-        }
-        @media (max-width: 420px) { .footer-grid { grid-template-columns: 1fr; } .footer-grid .footer-col:first-child { grid-column: auto; } }
-    </style>
-    <link rel="icon" type="image/png" href="icon.png">
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 56px;
+      background: var(--page);
+      color: var(--text);
+      font: 16px/1.75 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      width: min(100%, 860px);
+      margin: 0 auto;
+      padding: clamp(24px, 5vw, 56px);
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      box-shadow: 0 8px 30px rgba(15, 23, 42, .04);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(2rem, 5vw, 2.65rem);
+      line-height: 1.2;
+      letter-spacing: -.04em;
+    }
+    .updated { margin: 0 0 34px; color: var(--muted); font-size: .94rem; }
+    h2 {
+      margin: 30px 0 8px;
+      font-size: 1.2rem;
+      line-height: 1.4;
+      letter-spacing: -.015em;
+    }
+    h2:first-child { margin-top: 0; }
+    p { margin: 0 0 14px; color: #334155; }
+    ul { margin: 8px 0 18px; padding-left: 1.5rem; color: #334155; }
+    li { margin: 5px 0; padding-left: 3px; }
+    a { color: var(--link); text-decoration: underline; text-underline-offset: 3px; }
+    a:hover { color: #1d4ed8; }
+    .legal-note {
+      margin-top: 36px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: .85rem;
+    }
+    @media (max-width: 520px) {
+      body { padding: 12px 10px 28px; font-size: 15px; }
+      main { padding: 24px 19px; border-radius: 12px; }
+      h2 { font-size: 1.1rem; }
+    }
+  </style>
 </head>
-
 <body>
+  <main>
+    <h1>Terms of Service</h1>
+    <p class="updated">For AruGo · Last updated: December 12, 2026</p>
 
-    <!-- Announcement Bar -->
-    <div class="announcement-bar">
-        <span class="pill"><span class="dot"></span> AruGo</span>
-        Remote control for compatible Google TV and Android TV devices
-    </div>
+    <h2>1. Acceptance of Terms</h2>
+    <p>By downloading, installing, or using the AruGo application ("App"), you agree to be bound by these Terms of Service. If you do not agree to these terms, do not use the App.</p>
 
-    <!-- Header Navigation -->
-    <header id="site-header">
-        <div class="container">
-            <nav class="nav">
-                <div class="logo">
-                    <a href="../">
-                        <img src="icon.png" alt="AruGo app icon" class="logo-icon" loading="lazy">
-                    </a>
-                    <h1><a href="../">AruGo</a></h1>
-                </div>
-                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </button>
-                <ul class="nav-links" id="navLinks">
-                    <li><a href="../">Home</a></li>
-                    <li><a href="../faq.html">FAQ</a></li>
-                    <li><a href="../contact.html">Contact</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
+    <h2>2. License Grant</h2>
+    <p>Smart Remote Labs grants you a limited, non-exclusive, non-transferable, revocable license to use the App for your personal, non-commercial purposes, subject to these Terms. You may not copy, modify, distribute, sell, lease, or sublicense the App except as permitted by applicable law or with our prior written permission.</p>
 
-    <!-- Terms Section -->
-    <section class="legal-section">
-        <div class="container">
-            <nav class="breadcrumbs" aria-label="Breadcrumb">
-                <a href="../">Home</a>
-                <span class="separator">›</span>
-                <span class="current">Terms of Service</span>
-            </nav>
+    <h2>3. Acceptable Use</h2>
+    <p>You agree not to use the App to:</p>
+    <ul>
+      <li>Violate any applicable law or regulation</li>
+      <li>Infringe another party's intellectual property or other rights</li>
+      <li>Transmit malware or other harmful code</li>
+      <li>Attempt to gain unauthorized access to a device, network, or service</li>
+      <li>Interfere with or disrupt the App or its associated services</li>
+      <li>Reverse engineer, decompile, or disassemble the App, except where applicable law permits it</li>
+    </ul>
 
-            <h1>Terms of Service</h1>
-            <p class="section-subtitle">Last updated: December 12, 2026</p>
+    <h2>4. Device Compatibility and Network Requirements</h2>
+    <p>AruGo is designed to provide remote-control features for compatible Google TV and Android TV devices. Device discovery, pairing, and available controls may depend on the TV or streaming device model, its software version, network configuration, and settings. Your phone and TV generally need to be connected to the same local Wi-Fi network, and the TV may need to display and approve a pairing PIN or enable relevant remote-control settings.</p>
+    <p>We do not guarantee compatibility with every device or that every feature will be available on every supported device. Manufacturers may change their software, protocols, or device behavior at any time, which may affect the App's operation. You are responsible for having a compatible device and network.</p>
 
-            <div class="legal-content">
-                <h2>1. Acceptance of Terms</h2>
-                <p>
-                    By downloading, installing, or using the AruGo application ("App"), you agree to be bound by these
-                    Terms of Service. If you do not agree to these terms, do not use the App.
-                </p>
+    <h2>5. Third-Party Services and Trademarks</h2>
+    <p>AruGo is an independent third-party application. It is not affiliated with, endorsed by, sponsored by, or otherwise associated with Google LLC or any television or streaming-device manufacturer. Google TV, Android TV, and Google are trademarks of Google LLC. All other trademarks belong to their respective owners. Use of these names is solely to describe compatibility.</p>
+    <p>The App may rely on features, software, or protocols provided by third parties or device manufacturers. We do not control those third parties and are not responsible for their products, services, changes, availability, or terms.</p>
 
-                <h2>2. License Grant</h2>
-                <p>
-                    Smart Remote Labs grants you a limited, non-exclusive, non-transferable, revocable license to use
-                    the App for your personal, non-commercial purposes, subject to these Terms. You may not copy,
-                    modify, distribute, sell, lease, or sublicense the App except as permitted by applicable law or
-                    with our prior written permission.
-                </p>
+    <h2>6. Ads, Purchases, and Paid Features</h2>
+    <p>The App may display advertisements and offer an optional AruGo Pro upgrade. AruGo Pro is offered as a one-time purchase intended to provide lifetime access to the Pro features described in the App at the time of purchase. It is not a recurring subscription. The price and included features will be shown in the App or through the relevant app store before you purchase.</p>
+    <p>Purchases are processed by the applicable app store and are subject to that store's payment, cancellation, and refund policies. We do not control app-store billing systems, and billing or refund requests may need to be directed to the relevant app store. Access to purchased features may depend on the app-store account and platform rules. Nothing in these Terms limits any consumer rights that cannot be excluded under applicable law.</p>
 
-                <h2>3. Acceptable Use</h2>
-                <p>You agree not to use the App to:</p>
-                <ul>
-                    <li>Violate any applicable law or regulation</li>
-                    <li>Infringe another party's intellectual property or other rights</li>
-                    <li>Transmit malware or other harmful code</li>
-                    <li>Attempt to gain unauthorized access to a device, network, or service</li>
-                    <li>Interfere with or disrupt the App or its associated services</li>
-                    <li>Reverse engineer, decompile, or disassemble the App, except where applicable law permits it</li>
-                </ul>
+    <h2>7. Disclaimer of Warranties</h2>
+    <p><strong>TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE APP IS PROVIDED "AS IS" AND "AS AVAILABLE," WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. WE DO NOT WARRANT THAT THE APP WILL BE UNINTERRUPTED, SECURE, ERROR-FREE, OR COMPATIBLE WITH EVERY DEVICE OR NETWORK.</strong></p>
 
-                <h2>4. Device Compatibility and Network Requirements</h2>
-                <p>
-                    AruGo is designed to provide remote-control features for compatible Google TV and Android TV
-                    devices. Device discovery, pairing, and available controls may depend on the TV or streaming
-                    device model, its software version, network configuration, and settings. Your phone and TV
-                    generally need to be connected to the same local Wi-Fi network, and the TV may need to display
-                    and approve a pairing PIN or enable relevant remote-control settings.
-                </p>
-                <p>
-                    We do not guarantee compatibility with every device or that every feature will be available on
-                    every supported device. Manufacturers may change their software, protocols, or device behavior
-                    at any time, which may affect the App's operation. You are responsible for having a compatible
-                    device and network.
-                </p>
+    <h2>8. Limitation of Liability</h2>
+    <p>To the maximum extent permitted by applicable law, Smart Remote Labs will not be liable for indirect, incidental, special, consequential, exemplary, or punitive damages, or for loss of data, profits, goodwill, or other intangible losses, arising out of or related to your use of, or inability to use, the App. Nothing in these Terms excludes liability that cannot lawfully be excluded or limited.</p>
 
-                <h2>5. Third-Party Services and Trademarks</h2>
-                <p>
-                    AruGo is an independent third-party application. It is not affiliated with, endorsed by, sponsored
-                    by, or otherwise associated with Google LLC or any television or streaming-device manufacturer.
-                    Google TV, Android TV, and Google are trademarks of Google LLC. All other trademarks belong to
-                    their respective owners. Use of these names is solely to describe compatibility.
-                </p>
-                <p>
-                    The App may rely on features, software, or protocols provided by third parties or device
-                    manufacturers. We do not control those third parties and are not responsible for their products,
-                    services, changes, availability, or terms.
-                </p>
+    <h2>9. Indemnification</h2>
+    <p>To the extent permitted by applicable law, you agree to indemnify and hold harmless Smart Remote Labs from claims, liabilities, damages, losses, and reasonable expenses arising from your misuse of the App or your violation of these Terms or applicable law.</p>
 
-                <h2>6. Ads, Purchases, and Paid Features</h2>
-                <p>
-                    The App may display advertisements and offer an optional AruGo Pro upgrade. AruGo Pro is offered
-                    as a one-time purchase intended to provide lifetime access to the Pro features described in the
-                    App at the time of purchase. It is not a recurring subscription. The price and included features
-                    will be shown in the App or through the relevant app store before you purchase.
-                </p>
-                <p>
-                    Purchases are processed by the applicable app store and are subject to that store's payment,
-                    cancellation, and refund policies. We do not control app-store billing systems, and billing or
-                    refund requests may need to be directed to the relevant app store. Access to purchased features
-                    may depend on the app-store account and platform rules. Nothing in these Terms limits any
-                    consumer rights that cannot be excluded under applicable law.
-                </p>
+    <h2>10. Intellectual Property</h2>
+    <p>The App and its original content, design, features, and functionality are owned by Smart Remote Labs or its licensors and are protected by applicable intellectual property laws. These Terms do not transfer ownership of any intellectual property to you.</p>
 
-                <h2>7. Disclaimer of Warranties</h2>
-                <p>
-                    TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE APP IS PROVIDED "AS IS" AND "AS AVAILABLE,"
-                    WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY,
-                    FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. WE DO NOT WARRANT THAT THE APP
-                    WILL BE UNINTERRUPTED, SECURE, ERROR-FREE, OR COMPATIBLE WITH EVERY DEVICE OR NETWORK.
-                </p>
+    <h2>11. Feedback</h2>
+    <p>If you submit feedback, ideas, or suggestions about the App, you grant Smart Remote Labs permission to use that feedback to improve or develop products and services without compensation or obligation to you. You retain ownership of any content or materials that you independently own.</p>
 
-                <h2>8. Limitation of Liability</h2>
-                <p>
-                    TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, SMART REMOTE LABS WILL NOT BE LIABLE FOR
-                    INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES, OR FOR LOSS OF
-                    DATA, PROFITS, GOODWILL, OR OTHER INTANGIBLE LOSSES, ARISING OUT OF OR RELATED TO YOUR USE OF,
-                    OR INABILITY TO USE, THE APP. Nothing in these Terms excludes liability that cannot lawfully be
-                    excluded or limited.
-                </p>
+    <h2>12. Suspension and Termination</h2>
+    <p>We may suspend or discontinue the App, or restrict access to it, where reasonably necessary for security, legal, operational, or misuse-related reasons. You may stop using the App at any time. Upon termination of this license, you must stop using the App and delete copies in your control, except where retention is permitted by law.</p>
 
-                <h2>9. Indemnification</h2>
-                <p>
-                    To the extent permitted by applicable law, you agree to indemnify and hold harmless Smart Remote
-                    Labs from claims, liabilities, damages, losses, and reasonable expenses arising from your misuse
-                    of the App or your violation of these Terms or applicable law.
-                </p>
+    <h2>13. Governing Law</h2>
+    <p>These Terms are governed by the laws applicable in the jurisdiction where Smart Remote Labs operates, without regard to conflict-of-law principles, except where mandatory consumer protection laws provide otherwise.</p>
 
-                <h2>10. Intellectual Property</h2>
-                <p>
-                    The App and its original content, design, features, and functionality are owned by Smart Remote
-                    Labs or its licensors and are protected by applicable intellectual property laws. These Terms do
-                    not transfer ownership of any intellectual property to you.
-                </p>
+    <h2>14. Severability</h2>
+    <p>If any provision of these Terms is held to be invalid or unenforceable, the remaining provisions will remain in effect to the fullest extent permitted by law.</p>
 
-                <h2>11. Feedback</h2>
-                <p>
-                    If you submit feedback, ideas, or suggestions about the App, you grant Smart Remote Labs
-                    permission to use that feedback to improve or develop products and services without compensation
-                    or obligation to you. You retain ownership of any content or materials that you independently own.
-                </p>
+    <h2>15. Changes to These Terms</h2>
+    <p>We may update these Terms from time to time. The updated version will be posted on this page with a revised "Last updated" date. Where required by law, we will provide additional notice. Your continued use of the App after updated Terms take effect constitutes acceptance of the changes.</p>
 
-                <h2>12. Suspension and Termination</h2>
-                <p>
-                    We may suspend or discontinue the App, or restrict access to it, where reasonably necessary for
-                    security, legal, operational, or misuse-related reasons. You may stop using the App at any time.
-                    Upon termination of this license, you must stop using the App and delete copies in your control,
-                    except where retention is permitted by law.
-                </p>
+    <h2>16. Contact Us</h2>
+    <p>If you have questions about these Terms of Service, email us at <a href="mailto:arugo.app@gmail.com">arugo.app@gmail.com</a>.</p>
 
-                <h2>13. Governing Law</h2>
-                <p>
-                    These Terms are governed by the laws applicable in the jurisdiction where Smart Remote Labs
-                    operates, without regard to conflict-of-law principles, except where mandatory consumer protection
-                    laws provide otherwise.
-                </p>
-
-                <h2>14. Severability</h2>
-                <p>
-                    If any provision of these Terms is held to be invalid or unenforceable, the remaining provisions
-                    will remain in effect to the fullest extent permitted by law.
-                </p>
-
-                <h2>15. Changes to These Terms</h2>
-                <p>
-                    We may update these Terms from time to time. The updated version will be posted on this page with
-                    a revised "Last updated" date. Where required by law, we will provide additional notice. Your
-                    continued use of the App after updated Terms take effect constitutes acceptance of the changes.
-                </p>
-
-                <h2>16. Contact Us</h2>
-                <p>
-                    If you have questions about these Terms of Service, email us at
-                    <a href="mailto:arugo.app@gmail.com">arugo.app@gmail.com</a>.
-                </p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer>
-        <div class="container footer-grid">
-            <div class="footer-col">
-                <div class="footer-brand">
-                    <img src="icon.png" alt="AruGo app icon" loading="lazy">
-                    <span>AruGo</span>
-                </div>
-                <h3>About</h3>
-                <p>AruGo is an independent remote-control app designed for compatible Google TV and Android TV devices.</p>
-            </div>
-
-            <div class="footer-col">
-                <h3>Product</h3>
-                <ul>
-                    <li><a href="../">Home</a></li>
-                    <li><a href="../faq.html">FAQ</a></li>
-                    <li><a href="../contact.html">Contact</a></li>
-                </ul>
-            </div>
-
-            <div class="footer-col">
-                <h3>Legal</h3>
-                <ul>
-                    <li><a href="../privacy.html">Privacy Policy</a></li>
-                    <li><a href="terms.html">Terms of Service</a></li>
-                    <li><a href="mailto:arugo.app@gmail.com">Contact</a></li>
-                </ul>
-            </div>
-
-            <div class="footer-col">
-                <h3>Get the App</h3>
-                <p>The AruGo app listing will be available here when published.</p>
-                <!-- Add the Google Play listing link after the app is published. -->
-            </div>
-        </div>
-
-        <div class="footer-bottom">
-            <p>&copy; 2026 Smart Remote Labs. All rights reserved.</p>
-            <p>
-                AruGo is an independent application and is not affiliated with, endorsed by, sponsored by, or
-                associated with Google LLC or any television or streaming-device manufacturer. Google TV and
-                Android TV are trademarks of Google LLC.
-            </p>
-        </div>
-    </footer>
-
-    <!-- Mobile Menu Toggle Script -->
-    <script>
-        const navToggle = document.getElementById('navToggle');
-        const navLinks = document.getElementById('navLinks');
-
-        if (navToggle && navLinks) {
-            navToggle.addEventListener('click', function () {
-                navToggle.classList.toggle('active');
-                navLinks.classList.toggle('active');
-            });
-
-            navLinks.addEventListener('click', function (e) {
-                if (e.target.tagName === 'A') {
-                    navToggle.classList.remove('active');
-                    navLinks.classList.remove('active');
-                }
-            });
-        }
-    </script>
-
+    <p class="legal-note">© 2026 Smart Remote Labs. AruGo is an independent application and is not affiliated with, endorsed by, sponsored by, or associated with Google LLC. Google TV and Android TV are trademarks of Google LLC.</p>
+  </main>
 </body>
 </html>
